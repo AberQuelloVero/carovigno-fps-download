@@ -5,7 +5,7 @@ Spara in Carovigno(BR).
 Le versioni giocabili sono nella sezione **Releases**: scarica lo zip, scompattalo e apri `Gioca.exe`.
 Il codice del gioco non e' in questo repository.
 
-## Versione web di prova
+## C'è una versione web di prova
 
 Il gioco esportato per il browser e' nel file [`web-prova/carovigno-fps-web-prova.zip`](web-prova/carovigno-fps-web-prova.zip) (30 MB).
 
