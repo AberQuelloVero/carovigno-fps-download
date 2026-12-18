@@ -7,11 +7,11 @@ Il codice del gioco non e' in questo repository.
 
 ## Versione web di prova
 
-La release `web-prova-v0.9` contiene il gioco esportato per il browser (`carovigno-fps-web-prova.zip`).
+Il gioco esportato per il browser e' nel file [`web-prova/carovigno-fps-web-prova.zip`](web-prova/carovigno-fps-web-prova.zip) (30 MB).
 
 Come provarla:
 
-1. Scarica lo zip dalla release e scompattalo.
+1. Scarica lo zip e scompattalo.
 2. Dalla cartella `carovigno-fps-web` avvia un server HTTP locale, per esempio con Python:
 
        python -m http.server 8080
