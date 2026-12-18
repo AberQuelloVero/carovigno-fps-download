@@ -3,7 +3,6 @@
 Spara in Carovigno(BR).
 
 Le versioni giocabili sono nella sezione **Releases**: scarica lo zip, scompattalo e apri `Gioca.exe`.
-Il codice del gioco non e' in questo repository.
 
 ## C'è una versione web di prova
 
